@@ -90,3 +90,9 @@
 ### 6. run
     cp model.so model.map ./build
     ./demo
+
+### 7. output
+    ======size: 1======
+    hole               // defect type
+    1                  // defect label
+    641,619,50,41.     // defect location
