@@ -95,4 +95,4 @@
     ======size: 1======
     hole               // defect type
     1                  // defect label
-    641,619,50,41.     // defect location
+    641,619,50,41.     // defect [x,y,w,h]
