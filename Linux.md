@@ -14,6 +14,13 @@
 
 ### 3. Develop your application according to demo.cpp
 
+#### 3.1 Interface 
+
+    __DLLEXPORT int lodDEyeNet(DEyeNet* dEyeNet_p);
+    __DLLEXPORT int detect(const DEyeNet dEyeNet_p, cv::Mat& frame, std::vector<DEFECT>& defects);
+
+#### 3.2 Application
+
     #include "DEye.h"
     #include <iostream>
 
